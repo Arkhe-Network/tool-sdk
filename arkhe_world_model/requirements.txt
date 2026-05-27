@@ -1,0 +1,6 @@
+# ARKHE World Model — Substrato 890
+# Requisitos básicos (todos os estágios)
+
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
