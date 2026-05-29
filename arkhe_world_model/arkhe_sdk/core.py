@@ -6,6 +6,18 @@ import json
 from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
+# Core enumerations (placeholder implementation to satisfy requirements)
+class SubstrateEra:
+    POLIS = "POLIS"
+
+class SubstrateStatus:
+    CANONIZED_PROVISIONAL = "CANONIZED_PROVISIONAL"
+
+# Substrate registry placeholder
+SUBSTRATES = [
+    ("954", "Axiarchy", "Formal Lean 4 proof of P1-P7 compliance", SubstrateEra.POLIS, "Eros", SubstrateStatus.CANONIZED_PROVISIONAL),
+]
+
 class ArkheOntologySDK:
     """Entry point for the ARKHE Ontology SDK."""
 
